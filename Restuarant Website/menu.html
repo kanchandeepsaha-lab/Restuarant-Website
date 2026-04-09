@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Menu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Menu</h1>
+
+<div class="menu">
+
+  <div class="item">
+    <h3>Pizza</h3>
+    <p>₹299</p>
+    <button onclick="addToCart('Pizza',299)">Add</button>
+  </div>
+
+  <div class="item">
+    <h3>Burger</h3>
+    <p>₹199</p>
+    <button onclick="addToCart('Burger',199)">Add</button>
+  </div>
+
+</div>
+
+<h2>Cart</h2>
+<ul id="cart"></ul>
+<p>Total: ₹<span id="total">0</span></p>
+
+</body>
+<script src="script.js"></script>
+</html>

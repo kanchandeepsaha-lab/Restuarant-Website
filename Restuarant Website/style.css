@@ -1,0 +1,53 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  background: #fff8f0;
+}
+
+header {
+  background: #ff4d4d;
+  color: white;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+}
+
+nav a {
+  color: white;
+  margin: 10px;
+  text-decoration: none;
+}
+
+.hero {
+  text-align: center;
+  padding: 100px;
+  background: url('https://source.unsplash.com/1200x400/?food') no-repeat center;
+  color: white;
+}
+
+button {
+  padding: 10px 20px;
+  background: orange;
+  border: none;
+  cursor: pointer;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  border: 1px solid #ddd;
+  padding: 10px;
+}
+
+.menu {
+  padding: 20px;
+}
+
+.item {
+  border-bottom: 1px solid #ccc;
+  padding: 10px;
+}
